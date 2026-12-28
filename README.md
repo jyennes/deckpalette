@@ -19,6 +19,7 @@
 - 🪄 **Nine effects (experimental):** HD Look, Sharpen, Clarity, CRT, Curved CRT, Film Grain, Sharp + Grain, Bloom and LCD Grid, each with a strength slider.
 - 🔘 **Back buttons (optional):** step through looks and effects without leaving the game.
 - 👁️ **Show original** for a quick before and after.
+- 🔄 **Offers updates** when there is a new version.
 - ⚫ **OLED friendly:** pure black stays black in every look.
 
 ## 📥 Install
@@ -32,7 +33,9 @@ You need [Decky Loader](https://decky.xyz) on your Steam Deck.
    ```
 3. Choose **Install**. Decky warns about any plugin from outside its store, so confirm to continue.
 
-**To update,** install from the same address again. Your settings and presets are kept.
+DeckPalette then offers each new version by itself, never during a game. Your settings and presets are kept. To check by hand only, turn off **Offer updates**.
+
+**Coming from 0.8.1 or older?** Install once more from the address above to get the updater.
 
 **Prefer a file?** Download the ZIP from the [latest release](https://github.com/jyennes/deckpalette/releases/latest) and choose **Install Plugin from ZIP File** instead.
 

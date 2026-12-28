@@ -16,6 +16,7 @@ import {
 import { ReactNode, useEffect, useRef, useState } from "react";
 import { Label, showLabel } from "./label";
 import { Support } from "./support";
+import { startUpdates, Updates, WaitingUpdate } from "./updates";
 
 type Values = {
   saturation: number;
@@ -380,6 +381,7 @@ function Content() {
 
   return (
     <>
+      <WaitingUpdate />
       <PanelSection>
         <PanelSectionRow>
           <ToggleField
@@ -556,6 +558,7 @@ function Content() {
           </PanelSection>
         </>
       )}
+      <Updates />
       <Support />
     </>
   );
@@ -613,6 +616,7 @@ export default definePlugin(() => {
   addEventListener<[State]>("effect_stopped", onEffectStopped);
   routerHook.addGlobalComponent("DeckPaletteLabel", Label);
 
+  const stopUpdates = startUpdates();
   void checkGame();
   const timer = window.setInterval(() => void checkGame(), 1000);
 
@@ -623,6 +627,7 @@ export default definePlugin(() => {
     icon: <Icon />,
     onDismount() {
       window.clearInterval(timer);
+      stopUpdates();
       removeEventListener("look_changed", onLook);
       removeEventListener("effect_stopped", onEffectStopped);
       routerHook.removeGlobalComponent("DeckPaletteLabel");
