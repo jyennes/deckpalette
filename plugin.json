@@ -1,0 +1,11 @@
+{
+  "name": "DeckPalette",
+  "author": "jyennes",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["display", "color", "saturation", "oled"],
+    "description": "Colour looks, sliders and screen effects, with separate colours per game.",
+    "image": ""
+  }
+}
