@@ -80,6 +80,10 @@ Looks and sliders are baked into one 3D colour table, which gamescope loads with
 
 To build it yourself, run `npm install`, then `npm run package`. The plugin is written to `out/DeckPalette.zip`.
 
+## 🧩 My other plugins
+
+- [Slim Home](https://github.com/jyennes/slim-home): a fast, console-style home screen for your Steam Deck, with eight looks.
+
 ## ☕ Support
 
 DeckPalette is free. If you enjoy it, a tip helps keep it going. Found a problem? [Open an issue](https://github.com/jyennes/deckpalette/issues).
